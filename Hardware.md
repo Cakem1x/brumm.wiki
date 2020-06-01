@@ -11,6 +11,7 @@ Documentation of the hardware we're using
 * Probably Raspberry Pi?
 * Minimum Requirements:
   * The right Pins to communicate with the RC Car hardware (PWM for servos)
+    * PWM Range: -100% 1100µs, +100% 1900µs [Source (Graupner System)](http://wiki.rc-network.de/index.php/PWM)
   * Wifi
 
 # Other Electronics
