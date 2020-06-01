@@ -15,4 +15,7 @@ Documentation of the hardware we're using
   * Wifi
 
 # Other Electronics
-* Something something switch for old remote control scheme as a backup
+First idea for implementing switch function:
+* 2x [Universal Switch](https://www.conrad.de/de/p/elektronischer-227389.html)
+* 1x [Y-Cable JR Plug](https://www.ebay.de/itm/Servo-Y-Kabel-150mm-Verlangerungskabel-JR-Servokabel-Futaba/202938087821?hash=item2f400d798d:g:2vIAAOSwUBlZsUB9)
+* misc JR plugs (male & female) [e.g. these](https://www.ebay.de/itm/5er-Set-Servo-Verl%C3%A4ngerungskabel-22AWG-Leitung-JR-RC-100mm-150mm-300mm-500mm/143444880771?var=442527697768)
