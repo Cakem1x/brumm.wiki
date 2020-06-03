@@ -7,6 +7,19 @@ Documentation of the hardware we're using
 * Receiver / RF Remote: [Reely GT2+1 EVO 3 Channel 2,4 GHz Remote](https://www.conrad.de/de/p/reely-gt2-1-evo-pistolengriff-fernsteuerung-2-4-ghz-anzahl-kanaele-3-inkl-1897778.html)
 * 2x 7.2V NiMH (6 Cell) Battery pack 3000-3300 mAh)
 
+# Measurements
+* Values measured using the remote control
+* PWM Frequency 60hz
+* PWM Voltage 3.4V
+* Steering-Servo
+  * min steering angle (steer right) : 1040 microsecs
+  * center steering angle: 1440 microsecs
+  * max steering angle (steer left) : 1820 microsecs
+* Motor
+  * maxspeed backwards: 1040 microsecs
+  * stop: 1500 microsecs
+  * maxspeed forward: 1980 microsecs
+
 # Microcontroller
 * Probably Raspberry Pi?
 * Minimum Requirements:
