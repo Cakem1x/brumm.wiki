@@ -19,6 +19,9 @@ Documentation of the hardware we're using
   * maxspeed backwards: 1040 microsecs
   * stop: 1500 microsecs
   * maxspeed forward: 1980 microsecs
+* Mode switch
+  * mode0: 1000 microsecs
+  * mode1: 2000 microsecs
 
 # Microcontroller
 * Probably Raspberry Pi?
