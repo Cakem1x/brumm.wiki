@@ -26,11 +26,16 @@ Documentation of the hardware we're using
   * mode1: 2000 microsecs
 
 # Microcontroller
-* Probably Raspberry Pi?
 * Minimum Requirements:
   * The right Pins to communicate with the RC Car hardware (PWM for servos)
     * PWM Range: -100% 1100µs, +100% 1900µs [Source (Graupner System)](http://wiki.rc-network.de/index.php/PWM)
   * Wifi
+* Arduino Mega
+  * Power Supply Options
+    * 5V pins not advised - use only with perfectly stable power supply. Bypasses regulators.
+    * USB Connector: 5V
+    * DC Jack: 7-12V
+    * Vin pin: 7-12V <-- probably best option
 
 # Other Electronics
 First idea for implementing switch function:
