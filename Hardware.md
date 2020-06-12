@@ -25,11 +25,10 @@ Documentation of the hardware we're using
   * mode0: 1000 microsecs
   * mode1: 2000 microsecs
 
-# Microcontroller
-* Minimum Requirements:
-  * The right Pins to communicate with the RC Car hardware (PWM for servos)
-    * PWM Range: -100% 1100µs, +100% 1900µs [Source (Graupner System)](http://wiki.rc-network.de/index.php/PWM)
-  * Wifi
+# Machine Brains
+## Arduino Nano
+* Interfaces with car hardware
+* Realtime capable
 * Arduino Nano
   * More Information:
     * Store page with tech specs: https://store.arduino.cc/arduino-nano
@@ -48,6 +47,10 @@ Documentation of the hardware we're using
       * Mini-B USB
       * VIN: 6-20V unregulated external power supply **<-- use this**
       * 5V: 5V regulated external power supply
+## Raspberry Pi 2 (for now)
+* Has Wifi for high-level communication
+* Runs a Linux
+* ARM processor
 
 # Other Electronics
 First idea for implementing switch function:
