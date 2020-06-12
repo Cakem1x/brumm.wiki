@@ -36,6 +36,24 @@ Documentation of the hardware we're using
     * USB Connector: 5V
     * DC Jack: 7-12V
     * Vin pin: 7-12V <-- probably best option
+* Arduino Nano
+  * More Information:
+    * Store page with tech specs: https://store.arduino.cc/arduino-nano
+    * Manual: https://www.arduino.cc/en/uploads/Main/ArduinoNanoManual23.pdf
+  * 14 Digital I/O Pins: D0 to D13
+    * 2 for Serial: RX (aka D0) & TX (D1)
+    * 6 PWM Pins: D3, D5, D6, D9, D10, D11 (8 bit PWN)
+      * 1 for motor controller
+      * 1 for steering servo
+    * 8 Analog Input Pins
+      * maybe use 2 for I2C: A4 (SDA) & A5 (SDL)
+  * 2 Interrupt Pins
+  * Power Supply: 
+    * The power source is automatically selected to the highest voltage source.
+    * Sources  
+      * Mini-B USB
+      * VIN: 6-20V unregulated external power supply
+      * 5V: 5V regulated external power supply
 
 # Other Electronics
 First idea for implementing switch function:
