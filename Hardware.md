@@ -27,6 +27,7 @@ Documentation of the hardware we're using
 
 # Machine Brains
 ## Arduino Nano
+* **0.1W** expected power consumption (20mA * 5V)
 * Interfaces with car hardware
 * Realtime capable
 * Arduino Nano
@@ -48,6 +49,7 @@ Documentation of the hardware we're using
       * VIN: 6-20V unregulated external power supply **<-- use this**
       * 5V: 5V regulated external power supply
 ## Raspberry Pi 2 (for now)
+* **2.3W** expected power consumption (450mA * 5V)
 * Has Wifi for high-level communication
 * Runs a Linux
 * ARM processor
