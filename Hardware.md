@@ -30,12 +30,6 @@ Documentation of the hardware we're using
   * The right Pins to communicate with the RC Car hardware (PWM for servos)
     * PWM Range: -100% 1100µs, +100% 1900µs [Source (Graupner System)](http://wiki.rc-network.de/index.php/PWM)
   * Wifi
-* Arduino Mega
-  * Power Supply Options
-    * 5V pins not advised - use only with perfectly stable power supply. Bypasses regulators.
-    * USB Connector: 5V
-    * DC Jack: 7-12V
-    * Vin pin: 7-12V <-- probably best option
 * Arduino Nano
   * More Information:
     * Store page with tech specs: https://store.arduino.cc/arduino-nano
@@ -52,7 +46,7 @@ Documentation of the hardware we're using
     * The power source is automatically selected to the highest voltage source.
     * Sources  
       * Mini-B USB
-      * VIN: 6-20V unregulated external power supply
+      * VIN: 6-20V unregulated external power supply **<-- use this**
       * 5V: 5V regulated external power supply
 
 # Other Electronics
